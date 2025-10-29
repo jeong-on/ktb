@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>유저 목록</title>
+</head>
+<body>
+<h2>유저 목록</h2>
+
+<table border="1">
+    <tr>
+        <th>이메일</th>
+        <th>닉네임</th>
+    </tr>
+    <tr th:each="user : ${users}">
+        <td th:text="${user.email}"></td>
+        <td th:text="${user.nickname}"></td>
+    </tr>
+</table>
+
+</body>
+</html>

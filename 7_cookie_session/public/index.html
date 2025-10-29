@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Storage Example</title>
+</head>
+<body>
+    <h2>LocalStorage and SessionStorage Example</h2>
+    <div>
+        <input type="text" id="localStorageInput" placeholder="Enter data for localStorage">
+        <button onclick="saveToLocalStorage()">Save to LocalStorage</button>
+        <button onclick="loadFromLocalStorage()">Load from LocalStorage</button>
+        <p id="localStorageOutput"></p>
+    </div>
+    <div>
+        <input type="text" id="sessionStorageInput" placeholder="Enter data for sessionStorage">
+        <button onclick="saveToSessionStorage()">Save to SessionStorage</button>
+        <button onclick="loadFromSessionStorage()">Load from SessionStorage</button>
+        <p id="sessionStorageOutput"></p>
+    </div>
+
+    <script src="storage.js"></script>
+</body>
+</html>
